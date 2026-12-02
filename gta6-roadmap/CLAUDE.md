@@ -61,3 +61,6 @@ La estrategia completa está en `estrategia-objetivos-2027.md`: largos «anális
 
 ## Regla de Oier (26/11): un vídeo largo día sí, día no
 Calendario: 27/11 L24 Online · 29/11 L17 consolas · 1/12 L23 lugares · 3/12 L20 cajas fuertes · 5/12 L21 easter eggs · 7/12 L25 policía (análisis) · 9/12 L26 bandas (análisis). Los 3 Shorts diarios se mantienen.
+
+## Regla de Oier (2/12): imágenes con Kreo
+Las imágenes nuevas (miniaturas, fondos) se generan con Kreo (`mcp__Kreo__generate_image`, proyecto 8b71dae5-0ec4-44ba-b4c2-d293ff1c1128, modelo `nano-banana`, 4 créditos; `get_generation` para descargarla), no con Higgsfield. Después se ponen los textos con PIL (Bebas Neue). En las comparativas de época, el personaje del pasado tiene que verse de esa época (L21: Arthur en 1899 con sombrero y fondo del Oeste), no una copia de Jason en sepia.
