@@ -1,0 +1,38 @@
+# Lo que han enseñado los 72 vídeos de GTA Oculto (análisis del 8/12/2026)
+
+Datos: YouTube Data API, 62 Shorts y 10 largos publicados entre el 17/11 y el 7/12 (visitas a 8/12).
+
+## Shorts
+- **Suelo de ~1.300 visitas.** Casi todos los Shorts se quedan entre 1.000 y 1.500: es lo que YouTube enseña a cualquiera. Mediana del canal: **1.340**. Solo 13 de 62 (1 de cada 5) pasan de 2.000. El objetivo es que más Shorts rompan ese suelo.
+- **Lo que rompe el suelo** (mediana / media por tipo):
+  - **Historia inquietante de un NPC o personaje**: 1.937 / 4.433. Ejemplos: la casa de alguien que sabe que vive en un videojuego (19.582), la vecina asesina (3.682) y el hombre de la bañera de gasolina (2.112). **Es el mejor tipo.**
+  - **Algo muy famoso y visual escondido**, sobre todo coches y barcos: el barco de Michael (5.182), el coche de Toretto (4.875), el de Paul Walker (3.425), las Tortugas Ninja (3.346) y Bob Esponja (2.477). Las referencias menos conocidas se quedan en ~1.100 (Scarface, Dexter, la pizza de Breaking Bad).
+  - **Conexión con GTA 5 o Red Dead**: 1.587 / 2.199 (Wade, 2.327; el sombrero de Arthur, 1.715).
+  - **Monstruos, mitos y fantasmas**: 1.170 / 1.490. Es el peor de los misterios (Bigfoot, La Llorona e Infierno, ~1.000). La excepción es el Kraken (2.803).
+  - **Noticias y consejos prácticos**: ninguno pasa de 2.000. Fuera.
+- **Duración**: los de menos de 17 s tienen mejor mediana (1.589) que los de 17-20 s (1.307) y los de 20-30 s (1.342).
+- **Hora**: el hueco de las 16:00 tiene la mejor mediana (1.715), frente a 1.344 a las 11:00 y 1.256 a las 21:00. Ahí va la pieza «ganadora».
+- **Segundas partes y temas repetidos fracasan**: la casa parte 2 sacó 1.173 (frente a 19.582), el barco del faro 950, Bigfoot la 2.ª vez 1.014 y La Llorona la 2.ª vez 1.222. **No repetir un tema ya publicado** (comprobar la lista de títulos del canal antes de escribir).
+- **Comentarios casi a cero** (máximo 4). El sello «¿SÍ O NO?» todavía no genera conversación; hay que medirlo.
+
+## Largos
+- **Solo funcionó uno**: «GTA 6 Ultimate vs Estándar: diferencias y si merece la pena», con **24.204 visitas**. Responde a una búsqueda con decisión de compra.
+- Todos los demás (guías, «todo lo que tienes que saber», lugares, trucos, dinero, Online) tienen entre 15 y 318 visitas.
+- Conclusión: el largo tiene que responder a una búsqueda concreta con intención («merece la pena», «diferencias», «cuál es mejor»). Hay que comprobar la demanda con el autocompletado antes de hacerlo.
+
+## Regla nueva (Oier, 8/12): 1 ganador + 2 pruebas cada día
+- **16:00 → GANADOR**: historia inquietante de un NPC o algo muy famoso y visual (coche, barco, personaje de GTA 5 o Red Dead). Tema nunca publicado, 14-16 s, la primera frase es el misterio y el cierre es «¿SÍ O NO?».
+- **11:00 y 21:00 → 2 PRUEBAS** de formatos distintos, rotando:
+  - **TOP 3**: recopilatorio de 3 secretos en ~20 s, del 3 al 1 y el mejor al final.
+  - **LOOP**: 9-10 s; la última frase se corta y enlaza con la primera para que se vuelva a ver.
+  - **SUSURRO**: creepypasta narrada lenta y en susurro, 20-25 s.
+  - **PREGUNTA**: empieza preguntando al espectador («¿Sabías que…?») en vez de afirmar.
+  - **POV**: «POV: eres el NPC que…», contado en primera persona.
+- **Medición**: a las 72 h, visitas frente a la mediana del canal (1.340) y frente al ganador del mismo día. Cada formato se prueba 3 veces. Si la mediana de sus 3 pruebas es ≥ 1,5× la del canal, pasa a ser «ganador». Si es < 0,8×, se descarta y entra uno nuevo.
+
+## Registro de pruebas
+| Fecha | Hora | ID | Formato | Tema | Visitas 72 h |
+|---|---|---|---|---|---|
+| 9/12 | 11:00 | P01 | TOP 3 | 3 coches de película | |
+| 9/12 | 16:00 | K46 | GANADOR | La policía de Capri te encierra | |
+| 9/12 | 21:00 | P02 | LOOP | El libro de Red Dead | |
