@@ -75,3 +75,6 @@ Análisis de los 72 vídeos y método en `aprendizajes-shorts.md`.
 
 ## Regla de Oier (9/12): los largos también los subo yo con Metricool
 Oier pidió subir también los largos. Se comprimen a 720p por debajo de 95 MB (2 pasadas, `-b:v (94*8*1024/dur-96)k`), se suben temporalmente a `metricool/` del repo, se programan con `type:"video"`, miniatura (`videoThumbnailUrl`), capítulos en la descripción y el comentario fijado como `firstCommentText`, y después se borran del repo. Títulos que empiecen por lo que la gente busca («GTA 6 policía…», «¿PS5 o PS5 Pro para GTA 6?»). Calendario: 9/12 L25 · 11/12 L17 · 13/12 L21 · 15/12 L20 · 17/12 L26 (tema por decidir).
+
+## Regla de Oier (9/12): miniaturas con el Jason de verdad
+Nada de Jason inventado por IA («AI slop»). Las miniaturas se montan con **imágenes oficiales de Rockstar** (`render/public/p/Jason_Duval_*.jpg`) recortadas con `rembg` (`u2net_human_seg`), fondos oficiales (`Vice_City_*.jpg`) y textos en Bebas Neue (scripts en `scratchpad/mini3/`). Si alguna vez se usa IA, mínimo 3 referencias oficiales de Jason y el modelo más caro (Nano Banana Pro en ElevenLabs). Ojo: Google bloquea los prompts que nombran a Rockstar, GTA, PlayStation o Arthur Morgan; si los bloquea, no reintentar reformulando: montar con imágenes oficiales. Sin armas en las miniaturas.
