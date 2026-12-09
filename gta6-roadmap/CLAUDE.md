@@ -72,3 +72,6 @@ Análisis de los 72 vídeos y método en `aprendizajes-shorts.md`.
 - 11:00 y 21:00: 🧪 2 pruebas de formatos distintos (TOP 3, LOOP, SUSURRO, PREGUNTA, POV), medidas a las 72 h frente a la mediana del canal.
 - Oier autorizó subir cada día las 3 piezas a Metricool sin pedir OK lote a lote.
 - No repetir temas ya publicados.
+
+## Regla de Oier (9/12): los largos también los subo yo con Metricool
+Oier pidió subir también los largos. Se comprimen a 720p por debajo de 95 MB (2 pasadas, `-b:v (94*8*1024/dur-96)k`), se suben temporalmente a `metricool/` del repo, se programan con `type:"video"`, miniatura (`videoThumbnailUrl`), capítulos en la descripción y el comentario fijado como `firstCommentText`, y después se borran del repo. Títulos que empiecen por lo que la gente busca («GTA 6 policía…», «¿PS5 o PS5 Pro para GTA 6?»). Calendario: 9/12 L25 · 11/12 L17 · 13/12 L21 · 15/12 L20 · 17/12 L26 (tema por decidir).
