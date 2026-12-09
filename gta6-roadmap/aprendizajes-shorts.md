@@ -36,3 +36,6 @@ Datos: YouTube Data API, 62 Shorts y 10 largos publicados entre el 17/11 y el 7/
 | 9/12 | 11:00 | P01 | TOP 3 | 3 coches de película | |
 | 9/12 | 16:00 | K46 | GANADOR | La policía de Capri te encierra | |
 | 9/12 | 21:00 | P02 | LOOP | El libro de Red Dead | |
+| 10/12 | 11:00 | P03 | SUSURRO | El hombre inmortal de Key Lento | |
+| 10/12 | 16:00 | K47 | GANADOR | Mensaje oculto en una canción de la radio | |
+| 10/12 | 21:00 | P04 | PREGUNTA | La camiseta de Jason y el primer GTA | |
