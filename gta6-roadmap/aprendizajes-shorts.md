@@ -39,3 +39,6 @@ Datos: YouTube Data API, 62 Shorts y 10 largos publicados entre el 17/11 y el 7/
 | 10/12 | 11:00 | P03 | SUSURRO | El hombre inmortal de Key Lento | |
 | 10/12 | 16:00 | K47 | GANADOR | Mensaje oculto en una canción de la radio | |
 | 10/12 | 21:00 | P04 | PREGUNTA | La camiseta de Jason y el primer GTA | |
+| 11/12 | 11:00 | P05 | POV | Escapar de la policía en el prólogo con Lucia | |
+| 11/12 | 16:00 | K48 | GANADOR | El oso del camión en la autopista | |
+| 11/12 | 21:00 | P06 | LOOP (2.ª) | Final secreto si fallas los atracos del desayuno | |
