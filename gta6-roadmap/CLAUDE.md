@@ -78,3 +78,9 @@ Oier pidió subir también los largos. Se comprimen a 720p por debajo de 95 MB (
 
 ## Regla de Oier (9/12): miniaturas con el Jason de verdad
 Nada de Jason inventado por IA («AI slop»). Las miniaturas se montan con **imágenes oficiales de Rockstar** (`render/public/p/Jason_Duval_*.jpg`) recortadas con `rembg` (`u2net_human_seg`), fondos oficiales (`Vice_City_*.jpg`) y textos en Bebas Neue (scripts en `scratchpad/mini3/`). Si alguna vez se usa IA, mínimo 3 referencias oficiales de Jason y el modelo más caro (Nano Banana Pro en ElevenLabs). Ojo: Google bloquea los prompts que nombran a Rockstar, GTA, PlayStation o Arthur Morgan; si los bloquea, no reintentar reformulando: montar con imágenes oficiales. Sin armas en las miniaturas.
+
+## Regla de Oier (11/12): miniaturas con Higgsfield y largos de búsquedas calientes
+- Miniaturas de largos con **Higgsfield** (`gpt_image_2_6`, `quality: max`, `2k`, `16:9`, 7 créditos), con 4 referencias oficiales de Jason recortadas (`scratchpad/hf/jason_ref_02/04/06/18.jpg`; media ids en Higgsfield: c541a3f5…, b5309902…, cc475ec8…, b966da00…). El texto (2-3 palabras) lo escribe el propio modelo. Sin armas. Sustituye a Kreo y a los montajes con PIL.
+- Ideas de largos: búsquedas calientes medidas con la API (mediana del top 10 en español y canales pequeños que pasan de 20k). Tabla en `aprendizajes-shorts.md`.
+- Un largo día sí, día no: 11/12 L17 · 13/12 L21 · 15/12 L20 · 17/12 L26 «Cómo salvar a Nicole» · 19/12 L27 · 21/12 L28…
+- Plan para acercar los vídeos a 10k: `aprendizajes-shorts.md`, sección «Plan para pasar de 10.000».

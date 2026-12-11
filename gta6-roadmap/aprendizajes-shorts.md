@@ -30,6 +30,30 @@ Datos: YouTube Data API, 62 Shorts y 10 largos publicados entre el 17/11 y el 7/
   - **POV**: «POV: eres el NPC que…», contado en primera persona.
 - **Medición**: a las 72 h, visitas frente a la mediana del canal (1.340) y frente al ganador del mismo día. Cada formato se prueba 3 veces. Si la mediana de sus 3 pruebas es ≥ 1,5× la del canal, pasa a ser «ganador». Si es < 0,8×, se descarta y entra uno nuevo.
 
+## Plan para pasar de 10.000 (11/12)
+Situación: de 84 vídeos, solo 2 pasan de 10.000 (Ultimate vs Estándar 25.246 y la casa del NPC 19.607). Los Shorts siguen en un suelo de ~1.300. No se puede garantizar 10k en cada vídeo, pero estos son los cambios que más lo acercan:
+
+1. **Shorts que responden a búsquedas calientes (cambio más grande).** En las búsquedas de esta semana, canales pequeñísimos revientan con Shorts-guía de lo que la gente busca ahora mismo: «Cómo SALVAR a Nicole» (canal de 200 subs → 46.173), «mejores tatuajes» (885 subs → 643.918), «Cómo ganar dinero rápido» (11.200 subs → 187.378). Nuestros Shorts son curiosidades que nadie busca. **Nuevo hueco de prueba: SHORT-GUÍA** (30-45 s, título = la búsqueda exacta: «Cómo salvar a Nicole en GTA 6», «Dónde están los coches blindados de GTA 6»…), sacado de cada largo.
+2. **Que se VEA lo que se cuenta.** Con clips genéricos del tráiler el espectador nunca ve la casa, el barco o el cangrejo, y se va. Lo que más mejoraría: clips de gameplay reales del sitio (si Oier puede grabar 5-10 s con la consola, la mejora es enorme). Sin eso, la primera imagen siempre es la más fuerte que tengamos y el texto grande dice el objeto en el segundo 0.
+3. **Gancho en el segundo 0**: la primera frase es la pregunta o el misterio, sin introducción. 13-16 s en total.
+4. **Solo temas con historial ganador**: un NPC que «sabe algo», algo famoso escondido (coche, barco, personaje de GTA 5 o Red Dead). Fuera monstruos, noticias y referencias poco conocidas.
+5. **Largos = búsqueda con intención** (como Ultimate vs Estándar): cada largo responde a una búsqueda caliente con poca competencia en español, comprobada con la API (ver «Ideas de largos»).
+6. **Miniaturas de largos con Higgsfield** (GPT Image 2.6, calidad máxima, 4 referencias oficiales de Jason): una idea, 2-3 palabras enormes y la cara de Jason con emoción.
+
+## Ideas de largos (búsquedas calientes, 11/12)
+Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k subs) pasan de 20k:
+| Búsqueda | Mediana top 10 | Pequeños >20k | Nota |
+|---|---|---|---|
+| cómo salvar a Nicole | 7.326 | 3 | Canal de 4.680 subs: 265.516 con 8:47. **Hecho: L26 (17/12).** |
+| todos los finales / final bueno | 272.625 | 0 | Enorme demanda, mucha competencia. Candidato a L27. |
+| GTA 6 vs RDR2 | 177.369 | 1 | Un canal de 18.300 subs: 1,18 M. Hueco en español. |
+| merece la pena | 139.844 | 1 | Encaja con nuestro único largo ganador. |
+| misiones secundarias | 98.641 | 0 | |
+| dinero rápido | 33.855 | 2 | Ya tenemos L12 (no repetir el mismo enfoque). |
+| coches blindados | 29.070 | 1 | Muy reciente (7-9/12). |
+| comprar casas | 16.118 | 3 | |
+| mejores tatuajes | 12.999 | 1 | Mejor como Short-guía. |
+
 ## Registro de pruebas
 | Fecha | Hora | ID | Formato | Tema | Visitas 72 h |
 |---|---|---|---|---|---|
