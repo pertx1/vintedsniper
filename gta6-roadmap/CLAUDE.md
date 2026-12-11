@@ -84,3 +84,9 @@ Nada de Jason inventado por IA («AI slop»). Las miniaturas se montan con **im�
 - Ideas de largos: búsquedas calientes medidas con la API (mediana del top 10 en español y canales pequeños que pasan de 20k). Tabla en `aprendizajes-shorts.md`.
 - Un largo día sí, día no, ordenados por potencial (Oier, 11/12): 11/12 L17 · 13/12 L26 Nicole · 15/12 L27 finales · 17/12 L21 Arthur Morgan · 19/12 L20 cajas fuertes · 21/12 L28…
 - Plan para acercar los vídeos a 10k: `aprendizajes-shorts.md`, sección «Plan para pasar de 10.000».
+
+## Regla de Oier (11/12): Shorts mejorados desde el 12/12
+- Hueco de las 11:00 = 📍 **SHORT-GUÍA** (ID G..): responde a una búsqueda caliente (medida con `scratchpad/comp.py` y el autocompletado), título = la búsqueda exacta, primera frase = la pregunta, 25-35 s de pasos con 2 fuentes, comentario fijado que manda al largo del mismo tema. Primero: G01 «Cómo salvar a Nicole» (12/12) → L26 (13/12).
+- 16:00 🏆 ganador y 21:00 🧪 prueba siguen igual. En todos: gancho en el segundo 0, el objeto del que se habla a la vista en el primer plano (si no hay clip, imagen vertical de Higgsfield 9:16 con referencias de Jason, sin armas ni texto) y cierre «¿SÍ O NO?».
+- Imágenes oficiales sin armas para Shorts y tarjetas: Jason_and_Lucia_14 y 16, Lucia_Caminos_01/02/03, Raul_Bautista_01/03 (no usar Jason_and_Lucia_15/17, Rooftop ni Lock_And_Load).
+- La rutina de las mañanas (`trig_01X8AGcNvaNaQtxbCxQDkko5`) ya lleva este método, Higgsfield para las miniaturas y los largos por Metricool.
