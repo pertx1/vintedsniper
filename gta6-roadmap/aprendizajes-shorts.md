@@ -42,3 +42,6 @@ Datos: YouTube Data API, 62 Shorts y 10 largos publicados entre el 17/11 y el 7/
 | 11/12 | 11:00 | P05 | POV | Escapar de la policía en el prólogo con Lucia | |
 | 11/12 | 16:00 | K48 | GANADOR | El oso del camión en la autopista | |
 | 11/12 | 21:00 | P06 | LOOP (2.ª) | Final secreto si fallas los atracos del desayuno | |
+| 12/12 | 11:00 | P07 | PREGUNTA (2.ª) | La casa de Barbie | |
+| 12/12 | 16:00 | K49 | GANADOR | La mujer de la antena que sabe quién eres | |
+| 12/12 | 21:00 | P08 | SUSURRO (2.ª) | La cabaña del cangrejo gigante | |
