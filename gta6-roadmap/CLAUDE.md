@@ -82,5 +82,5 @@ Nada de Jason inventado por IA («AI slop»). Las miniaturas se montan con **im�
 ## Regla de Oier (11/12): miniaturas con Higgsfield y largos de búsquedas calientes
 - Miniaturas de largos con **Higgsfield** (`gpt_image_2_6`, `quality: max`, `2k`, `16:9`, 7 créditos), con 4 referencias oficiales de Jason recortadas (`scratchpad/hf/jason_ref_02/04/06/18.jpg`; media ids en Higgsfield: c541a3f5…, b5309902…, cc475ec8…, b966da00…). El texto (2-3 palabras) lo escribe el propio modelo. Sin armas. Sustituye a Kreo y a los montajes con PIL.
 - Ideas de largos: búsquedas calientes medidas con la API (mediana del top 10 en español y canales pequeños que pasan de 20k). Tabla en `aprendizajes-shorts.md`.
-- Un largo día sí, día no: 11/12 L17 · 13/12 L21 · 15/12 L20 · 17/12 L26 «Cómo salvar a Nicole» · 19/12 L27 · 21/12 L28…
+- Un largo día sí, día no, ordenados por potencial (Oier, 11/12): 11/12 L17 · 13/12 L26 Nicole · 15/12 L27 finales · 17/12 L21 Arthur Morgan · 19/12 L20 cajas fuertes · 21/12 L28…
 - Plan para acercar los vídeos a 10k: `aprendizajes-shorts.md`, sección «Plan para pasar de 10.000».
