@@ -67,6 +67,8 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 11/12 | 16:00 | K48 | GANADOR | El oso del camión en la autopista | |
 | 11/12 | 21:00 | P06 | LOOP (2.ª) | Final secreto si fallas los atracos del desayuno | |
 | 12/12 | 11:00 | G01 | 📍 SHORT-GUÍA | Cómo salvar a Nicole | |
+| 13/12 | 11:00 | G02 | 📍 SHORT-GUÍA | Porsche rosa gratis (búsqueda: mediana 39k) | |
+| 13/12 | 16:00 | K50 | GANADOR | El barco de Niko Bellic (Platypus IV) | |
 | 13/12 | 21:00 | P07 | PREGUNTA (2.ª) | La casa de Barbie | |
 | 12/12 | 16:00 | K49 | GANADOR | La mujer de la antena que sabe quién eres | |
 | 12/12 | 21:00 | P08 | SUSURRO (2.ª) | La cabaña del cangrejo gigante | |
