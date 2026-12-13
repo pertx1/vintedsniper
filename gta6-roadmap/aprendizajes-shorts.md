@@ -60,9 +60,9 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 9/12 | 11:00 | P01 | TOP 3 | 3 coches de película | 1.378 (1,03×) |
 | 9/12 | 16:00 | K46 | GANADOR | La policía de Capri te encierra | 1.088 (0,81×) |
 | 9/12 | 21:00 | P02 | LOOP | El libro de Red Dead | 1.149 (0,86×) |
-| 10/12 | 11:00 | P03 | SUSURRO | El hombre inmortal de Key Lento | |
-| 10/12 | 16:00 | K47 | GANADOR | Mensaje oculto en una canción de la radio | |
-| 10/12 | 21:00 | P04 | PREGUNTA | La camiseta de Jason y el primer GTA | |
+| 10/12 | 11:00 | P03 | SUSURRO | El hombre inmortal de Key Lento | 1.041 (0,78×) |
+| 10/12 | 16:00 | K47 | GANADOR | Mensaje oculto en una canción de la radio | 1.221 (0,91×) |
+| 10/12 | 21:00 | P04 | PREGUNTA | La camiseta de Jason y el primer GTA | 1.328 (0,99×) |
 | 11/12 | 11:00 | P05 | POV | Escapar de la policía en el prólogo con Lucia | |
 | 11/12 | 16:00 | K48 | GANADOR | El oso del camión en la autopista | |
 | 11/12 | 21:00 | P06 | LOOP (2.ª) | Final secreto si fallas los atracos del desayuno | |
@@ -72,3 +72,6 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 13/12 | 21:00 | P07 | PREGUNTA (2.ª) | La casa de Barbie | |
 | 12/12 | 16:00 | K49 | GANADOR | La mujer de la antena que sabe quién eres | |
 | 12/12 | 21:00 | P08 | SUSURRO (2.ª) | La cabaña del cangrejo gigante | |
+| 14/12 | 11:00 | G03 | 📍 SHORT-GUÍA | El Bugatti (Truffade Thrax) | |
+| 14/12 | 16:00 | K51 | GANADOR | El túnel falso del Correcaminos | |
+| 14/12 | 21:00 | P09 | POV (2.ª) | Mansión de Red Dead = caseta de perro | |
