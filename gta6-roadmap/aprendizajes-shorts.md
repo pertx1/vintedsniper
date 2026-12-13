@@ -75,3 +75,14 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 14/12 | 11:00 | G03 | 📍 SHORT-GUÍA | El Bugatti (Truffade Thrax) | |
 | 14/12 | 16:00 | K51 | GANADOR | El túnel falso del Correcaminos | |
 | 14/12 | 21:00 | P09 | POV (2.ª) | Mansión de Red Dead = caseta de perro | |
+
+## Lectura de stats 13/12 (50 últimos vídeos, 202 subs, 169.959 vistas)
+
+- **Los que pasan de 2.000 vistas tienen lo mismo:** una referencia famosa de fuera de GTA 6 + «está escondido en GTA 6» + 14-18 s. Ejemplos: el barco de Michael (5.194), el coche de Toretto (4.879), las Tortugas Ninja (3.351), el Kraken (2.850), Padre de Familia (2.637), Bob Esponja (2.522), The Last of Us (2.375).
+- **Los recientes se quedan en ~1.000:** son temas sin una marca famosa detrás (la antena, el cangrejo, el camión) o pasan de 20 s (el cangrejo, 24 s → 875; G01, 26 s → 998).
+- **Los largos no arrancan:** PS5 (10), los 12 lugares (55), Online (99) y la policía (131). Nadie los encuentra; los Shorts no les pasan público.
+- **Regla desde el 14/12:**
+  - 2 de 3 Shorts al día con una marca/franquicia famosa en el título.
+  - Fórmula del título: «[emoji] [COSA FAMOSA] está escondido en GTA 6».
+  - 18 s como máximo (las guías 📍 pueden llegar a 30 s).
+- **Largos:** probar recopilaciones de los temas ganadores, p. ej. «15 easter eggs de PELÍCULAS escondidos en GTA 6». Enlazar cada Short ganador a ese largo con «Vídeo relacionado».
