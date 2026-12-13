@@ -86,3 +86,11 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
   - Fórmula del título: «[emoji] [COSA FAMOSA] está escondido en GTA 6».
   - 18 s como máximo (las guías 📍 pueden llegar a 30 s).
 - **Largos:** probar recopilaciones de los temas ganadores, p. ej. «15 easter eggs de PELÍCULAS escondidos en GTA 6». Enlazar cada Short ganador a ese largo con «Vídeo relacionado».
+
+## Clip prohibido (13/12)
+
+- **gp/coche2 está PROHIBIDO.** Es un robo de coche: sale «Crime reported» en inglés y, al final, una persona tirada en el suelo.
+- El archivo se ha sustituido por una copia de gp/calle (una pickup negra en una calle, sin texto).
+- El original está guardado como coche2_BANEADO.mp4.
+- G02 ya se publicó con él, el 13/12 a las 11:00.
+- Se vuelven a renderizar P07, G03, K51 y L26, y después L27, L21 y L20.
