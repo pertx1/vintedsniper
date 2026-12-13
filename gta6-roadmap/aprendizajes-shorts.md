@@ -94,3 +94,6 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 - El original está guardado como coche2_BANEADO.mp4.
 - G02 ya se publicó con él, el 13/12 a las 11:00.
 - Se vuelven a renderizar P07, G03, K51 y L26, y después L27, L21 y L20.
+
+## Clip prohibido (13/12): gp/mar1
+Avión estrellado hundiéndose en el mar con 4 estrellas de búsqueda y el texto en inglés «Engine destroyed». Se ha sustituido el archivo por una copia de gp/mar2 (Jason nadando). El original está en `scratchpad/mar1_BANEADO.mp4`. Afecta a los largos programados L27, L21 y L20: se arreglan al volver a renderizarlos.
