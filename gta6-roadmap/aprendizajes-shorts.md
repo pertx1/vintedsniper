@@ -100,3 +100,10 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 
 ## Clip prohibido (13/12): gp/mar1
 Avión estrellado hundiéndose en el mar con 4 estrellas de búsqueda y el texto en inglés «Engine destroyed». Se ha sustituido el archivo por una copia de gp/mar2 (Jason nadando). El original está en `scratchpad/mar1_BANEADO.mp4`. Afecta a los largos programados L27, L21 y L20: se arreglan al volver a renderizarlos.
+
+## Nuestro «vídeo PS Vita» (análisis del 14/12)
+- **«GTA 6 Ultimate vs Estándar» (hN6FNS-JnFk)**: 25.633 visitas en 24 días, 50 % de retención media, 35 suscriptores (el resto de largos: 0-1), unas 1.290 h de visionado (≈ 1/3 de las 4.000 h).
+- De dónde vienen sus visitas: búsqueda 11.916 (47 %), página de suscripciones/inicio 8.883, vídeos sugeridos 3.764.
+- Búsquedas que lo traen: «gta 6 ultimate edition vs standard», «diferencia entre gta 6 standard y ultimate», «vale la pena gta 6 ultimate edition», «gta 6 deluxe edition», «gta iv ultimate edition»…
+- Los otros 11 largos: 7-319 visitas, casi sin búsqueda (0-29), retención 27-41 %.
+- **Conclusión:** lo que funciona es responder una **duda de compra** que la gente busca con esas palabras exactas. Repetir ese tema (ediciones / qué comprar / ¿merece la pena?) antes que temas de «curiosidades» en largo.
