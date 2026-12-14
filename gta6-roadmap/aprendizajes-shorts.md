@@ -28,7 +28,7 @@ Datos: YouTube Data API, 62 Shorts y 10 largos publicados entre el 17/11 y el 7/
   - **SUSURRO**: creepypasta narrada lenta y en susurro, 20-25 s.
   - **PREGUNTA**: empieza preguntando al espectador («¿Sabías que…?») en vez de afirmar.
   - **POV**: «POV: eres el NPC que…», contado en primera persona.
-- **Medición**: a las 72 h, visitas frente a la mediana del canal (1.340) y frente al ganador del mismo día. Cada formato se prueba 3 veces. Si la mediana de sus 3 pruebas es ≥ 1,5× la del canal, pasa a ser «ganador». Si es < 0,8×, se descarta y entra uno nuevo.
+- **Medición**: a las 72 h, visitas frente a la mediana del canal (1.340; desde el 14/12, 1.228 = mediana de los 30 últimos Shorts) y frente al ganador del mismo día. Cada formato se prueba 3 veces. Si la mediana de sus 3 pruebas es ≥ 1,5× la del canal, pasa a ser «ganador». Si es < 0,8×, se descarta y entra uno nuevo.
 
 ## Plan para pasar de 10.000 (11/12)
 Situación: de 84 vídeos, solo 2 pasan de 10.000 (Ultimate vs Estándar 25.246 y la casa del NPC 19.607). Los Shorts siguen en un suelo de ~1.300. No se puede garantizar 10k en cada vídeo, pero estos son los cambios que más lo acercan:
@@ -63,9 +63,9 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 10/12 | 11:00 | P03 | SUSURRO | El hombre inmortal de Key Lento | 1.041 (0,78×) |
 | 10/12 | 16:00 | K47 | GANADOR | Mensaje oculto en una canción de la radio | 1.221 (0,91×) |
 | 10/12 | 21:00 | P04 | PREGUNTA | La camiseta de Jason y el primer GTA | 1.328 (0,99×) |
-| 11/12 | 11:00 | P05 | POV | Escapar de la policía en el prólogo con Lucia | |
-| 11/12 | 16:00 | K48 | GANADOR | El oso del camión en la autopista | |
-| 11/12 | 21:00 | P06 | LOOP (2.ª) | Final secreto si fallas los atracos del desayuno | |
+| 11/12 | 11:00 | P05 | POV | Escapar de la policía en el prólogo con Lucia | 1.051 (0,86×) |
+| 11/12 | 16:00 | K48 | GANADOR | El oso del camión en la autopista | 1.305 (1,06×) |
+| 11/12 | 21:00 | P06 | LOOP (2.ª) | Final secreto si fallas los atracos del desayuno | 1.206 (0,98×) |
 | 12/12 | 11:00 | G01 | 📍 SHORT-GUÍA | Cómo salvar a Nicole | |
 | 13/12 | 11:00 | G02 | 📍 SHORT-GUÍA | Porsche rosa gratis (búsqueda: mediana 39k) | |
 | 13/12 | 16:00 | K50 | GANADOR | El barco de Niko Bellic (Platypus IV) | |
@@ -75,6 +75,9 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 14/12 | 11:00 | G03 | 📍 SHORT-GUÍA | El Bugatti (Truffade Thrax) | |
 | 14/12 | 16:00 | K51 | GANADOR | El túnel falso del Correcaminos | |
 | 14/12 | 21:00 | P09 | POV (2.ª) | Mansión de Red Dead = caseta de perro | |
+| 15/12 | 11:00 | G04 | 📍 SHORT-GUÍA | Clonador de llaves (búsqueda: 38k y 28k en el top) | |
+| 15/12 | 16:00 | K52 | GANADOR | La postal de Liberty City (pista de GTA 7) | |
+| 15/12 | 21:00 | P10 | SUSURRO (3.ª) | El signo de interrogación de Capri (misterio de Red Dead) | |
 
 ## Lectura de stats 13/12 (50 últimos vídeos, 202 subs, 169.959 vistas)
 
