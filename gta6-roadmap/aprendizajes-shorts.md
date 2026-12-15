@@ -66,18 +66,21 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 11/12 | 11:00 | P05 | POV | Escapar de la policía en el prólogo con Lucia | 1.051 (0,86×) |
 | 11/12 | 16:00 | K48 | GANADOR | El oso del camión en la autopista | 1.305 (1,06×) |
 | 11/12 | 21:00 | P06 | LOOP (2.ª) | Final secreto si fallas los atracos del desayuno | 1.206 (0,98×) |
-| 12/12 | 11:00 | G01 | 📍 SHORT-GUÍA | Cómo salvar a Nicole | |
+| 12/12 | 11:00 | G01 | 📍 SHORT-GUÍA | Cómo salvar a Nicole | 1.045 (0,85×) |
 | 13/12 | 11:00 | G02 | 📍 SHORT-GUÍA | Porsche rosa gratis (búsqueda: mediana 39k) | |
 | 13/12 | 16:00 | K50 | GANADOR | El barco de Niko Bellic (Platypus IV) | |
 | 13/12 | 21:00 | P07 | PREGUNTA (2.ª) | La casa de Barbie | |
-| 12/12 | 16:00 | K49 | GANADOR | La mujer de la antena que sabe quién eres | |
-| 12/12 | 21:00 | P08 | SUSURRO (2.ª) | La cabaña del cangrejo gigante | |
+| 12/12 | 16:00 | K49 | GANADOR | La mujer de la antena que sabe quién eres | 1.141 (0,93×) |
+| 12/12 | 21:00 | P08 | SUSURRO (2.ª) | La cabaña del cangrejo gigante | 997 (0,81×) |
 | 14/12 | 11:00 | G03 | 📍 SHORT-GUÍA | El Bugatti (Truffade Thrax) | |
 | 14/12 | 16:00 | K51 | GANADOR | El túnel falso del Correcaminos | |
 | 14/12 | 21:00 | P09 | POV (2.ª) | Mansión de Red Dead = caseta de perro | |
 | 15/12 | 11:00 | G04 | 📍 SHORT-GUÍA | Clonador de llaves (búsqueda: 38k y 28k en el top) | |
 | 15/12 | 16:00 | K52 | GANADOR | La postal de Liberty City (pista de GTA 7) | |
 | 15/12 | 21:00 | P10 | SUSURRO (3.ª) | El signo de interrogación de Capri (misterio de Red Dead) | |
+| 16/12 | 11:00 | G05 | 📍 SHORT-GUÍA | Misión de Mandy «Fontanería» (búsqueda: mediana 147k) | |
+| 16/12 | 16:00 | K53 | GANADOR | Pegatinas del Área 69 de San Andreas en Frogswater | |
+| 16/12 | 21:00 | P11 | TOP 3 (2.ª) | 3 guiños a otros GTA (Big Smoke, Grove Street, Banshee) | |
 
 ## Lectura de stats 13/12 (50 últimos vídeos, 202 subs, 169.959 vistas)
 
