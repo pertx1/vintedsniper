@@ -80,7 +80,13 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 15/12 | 21:00 | P10 | SUSURRO (3.ª) | El signo de interrogación de Capri (misterio de Red Dead) | |
 | 16/12 | 11:00 | G05 | 📍 SHORT-GUÍA | Misión de Mandy «Fontanería» (búsqueda: mediana 147k) | |
 | 16/12 | 16:00 | K53 | GANADOR | Pegatinas del Área 69 de San Andreas en Frogswater | |
-| 16/12 | 21:00 | P11 | TOP 3 (2.ª) | 3 guiños a otros GTA (Big Smoke, Grove Street, Banshee) | |
+| 16/12 | 21:00 | P11 | TOP 3 (2.ª) | 3 guiños a otros GTA (Big Smoke, Grove Street, Banshee) | 232 (0,19×) |
+| 17/12 | 11:00 | G06 | 📍 SHORT-GUÍA | (17/12) | 1.196 (0,97×) |
+| 20/12 | 16:00 | K54 | GANADOR | ¿Jason es bisnieto de Arthur Morgan? | |
+| 20/12 | 21:00 | P12 | — | (20/12) | |
+| 21/12 | 11:00 | G07 | 📍 SHORT-GUÍA | Misión de la orca (Rosebud, Oceanario) | |
+| 21/12 | 16:00 | K55 | GANADOR | La cueva de Stranger Things (Manifest Canyon) | |
+| 21/12 | 21:00 | P13 | POV (3.ª) | La casa de Navidad de Key Lento | |
 
 ## Lectura de stats 13/12 (50 últimos vídeos, 202 subs, 169.959 vistas)
 
