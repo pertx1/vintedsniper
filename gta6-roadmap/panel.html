@@ -211,7 +211,7 @@ svg text{fill:var(--muted);font-family:var(--mono);font-size:10px}
 
 <script>
 /* ============ DATOS ============ */
-const START = "2026-11-16", END = "2026-12-16", LAUNCH = "2026-11-19";
+const START = "2026-11-16", END = "2026-12-23", LAUNCH = "2026-11-19";
 const DAYS = [
  {d:"2026-11-16",ms:"Hoy: preparación",pub:"Nada (preparación)",tasks:[
   ["Preparación A: elegir nombre y @ en las 3 apps (20 min)","setup"],
@@ -411,7 +411,28 @@ const DAYS = [
   ["Ya programados en Metricool. En Studio → Detalles, poner «Vídeo relacionado»: los 3 → «12 lugares de GTA 6 a los que NUNCA deberías ir» (de 21/12 en adelante, K53/P11-tipo → L28). Y fijar el comentario de cada Short (2 min)","content"],
       ["Contestar los comentarios de los vídeos de ayer (10 min)","content"],
   ["Revisión del mes con Claude a partir del tracker (45 min)","review"],
-  ["Plan YPP hasta el 31/01: 3 vídeos largos por semana (L17 en adelante, según Google Trends) + comprobar horas y suscriptores","review"]]}
+  ["Plan YPP hasta el 31/01: 3 vídeos largos por semana (L17 en adelante, según Google Trends) + comprobar horas y suscriptores","review"]]},
+ {d:"2026-12-17",ms:"Guía + largo",pub:"📍 G06 «Cómo guardar coches» a las 11:00 · 🎬 L21 «¿Jason es bisnieto de Arthur Morgan?» a las 18:00",tasks:[
+  ["Ya programados en Metricool. En Studio → Detalles, poner «Vídeo relacionado» en cada Short y fijar su comentario (2 min)","content"],
+  ["Contestar los comentarios de los vídeos de ayer (10 min)","content"]]},
+ {d:"2026-12-18",ms:"Sin Shorts",pub:"Ningún Short (no se programaron)",tasks:[
+  ["Contestar los comentarios de los vídeos de ayer (10 min)","content"]]},
+ {d:"2026-12-19",ms:"Largo",pub:"🎬 L20 «Códigos de cajas fuertes» a las 18:00",tasks:[
+  ["Revisar la miniatura y el título de L20: solo 7 visitas en 14 h (10 min)","review"],
+  ["Contestar los comentarios de los vídeos de ayer (10 min)","content"]]},
+ {d:"2026-12-20",ms:"Vuelven los Shorts",pub:"🏆 K54 el coche de los Cazafantasmas a las 16:00 · 🧪 P12 el coche de Jurassic Park a las 21:00",tasks:[
+  ["Ya programados en Metricool. En Studio → Detalles, poner «Vídeo relacionado» en cada Short y fijar su comentario (2 min)","content"],
+  ["Contestar los comentarios de los vídeos de ayer (10 min)","content"]]},
+ {d:"2026-12-21",ms:"Recopilación de películas",pub:"📍 G07 «Misión de la orca» a las 11:00 · 🏆 K55 la cueva de Stranger Things a las 16:00 · 🎬 L28 «15 easter eggs de películas y series» a las 18:00 · 🧪 P13 POV casa de Navidad a las 21:00",tasks:[
+  ["Ya programados en Metricool. En Studio → Detalles, poner «Vídeo relacionado» → L28 en G07, K55 y P13, y fijar su comentario (5 min)","content"],
+  ["Encuesta en Comunidad: ¿qué easter egg de película te falta por ver? (5 min)","content"],
+  ["Contestar los comentarios de los vídeos de ayer (10 min)","content"]]},
+ {d:"2026-12-22",ms:"Shorts",pub:"Shorts del día (pendientes de preparar)",tasks:[
+  ["Pedir a Claude los 3 Shorts del día (5 min)","content"],
+  ["Contestar los comentarios de los vídeos de ayer (10 min)","content"]]},
+ {d:"2026-12-23",ms:"Largo de compra",pub:"🎬 L29 «Edición coleccionista, Ultimate o estándar: ¿cuál comprar?» a las 18:00",tasks:[
+  ["Pedir a Claude los 3 Shorts del día (5 min)","content"],
+  ["Contestar los comentarios de los vídeos de ayer (10 min)","content"]]}
 ];
 const KLBL={content:"Contenido",product:"Producto",promo:"Promoción",review:"Revisión",setup:"Preparación"};
 
@@ -1074,6 +1095,22 @@ const VIDS=[
  {id:"L8",d:"2026-12-20",h:"18:00",tipo:"Largo",titulo:"GTA 6 lugares secretos: el hotel encantado, Dog Island y más",thumb:"media/L8.jpg"},
  {id:"L15",d:"2026-12-20",h:"18:00",tipo:"Largo",titulo:"GTA 6 animales: Bigfoot, caimanes y todos sus secretos",thumb:"media/L15.jpg"},
  {id:"L16",d:"2026-12-20",h:"18:00",tipo:"Largo",titulo:"GTA 6 mejores misiones (sin spoilers)",thumb:"media/L16.jpg"},
+ {id:"G06",d:"2026-12-17",h:"11:00",tipo:"Short",listo:true,titulo:"GTA 6: cómo guardar coches (y que no desaparezcan)"},
+ {id:"L21",d:"2026-12-17",h:"18:00",tipo:"Largo",listo:true,titulo:"GTA 6 y Arthur Morgan: ¿Jason es su BISNIETO? Todas las pistas de Red Dead",thumb:"media/L21.jpg"},
+ {id:"L20",d:"2026-12-19",h:"18:00",tipo:"Largo",listo:true,titulo:"GTA 6 códigos de cajas fuertes: TODOS los fijos y cómo abrir la cámara del banco",thumb:"media/L20.jpg"},
+ {id:"K54",d:"2026-12-20",h:"16:00",tipo:"Short",listo:true,titulo:"👻 El coche de los CAZAFANTASMAS está escondido en GTA 6"},
+ {id:"P12",d:"2026-12-20",h:"21:00",tipo:"Short",listo:true,titulo:"🦖 ¿Sabías que el coche de JURASSIC PARK está en GTA 6?"},
+ {id:"G07",d:"2026-12-21",h:"11:00",tipo:"Short",listo:true,titulo:"GTA 6 misión de la orca: cómo liberarla (Rosebud)",
+  desc:"Cómo liberar a la orca en GTA 6, paso a paso:\n1. Ve al Oceanario de Vice City, en Catalan Key, y apúntate con los manifestantes de Dodos Rising.\n2. Espera el mensaje de Rosebud y, de noche, entra con ella en el acuario.\n3. Opcional: bucea en el tanque del manatí y saca su cristal.\n4. Fuera están cargando la orca en un camión: róbalo y llévala hasta el mar.\nOjo: Rosebud no te paga nada.\n\nFuentes: PowerPyx, gitm.gg, The Tab.\nAlgunas imágenes hechas con IA."+FIRMA,
+  tags:"#gta6 #orca #guia #gta6español #shorts",thumb:"media/G07.jpg",file:"media/G07.mp4"},
+ {id:"K55",d:"2026-12-21",h:"16:00",tipo:"Short",listo:true,titulo:"🚲 La cueva de STRANGER THINGS está escondida en GTA 6",
+  desc:"En GTA 6 hay una cueva escondida que homenajea a Stranger Things: está en Manifest Canyon, junto a un túnel del tren, en una grieta de la roca roja. Dentro hay una bici abandonada, una carta con el nombre de Chrissy y una luz que parpadea en la pared.\n\nFuentes: Dexerto, TechWiser, Sportskeeda.\nAlgunas imágenes hechas con IA."+FIRMA,
+  tags:"#gta6 #strangerthings #easteregg #shorts",thumb:"media/K55.jpg",file:"media/K55.mp4"},
+ {id:"L28",d:"2026-12-21",h:"18:00",tipo:"Largo",listo:true,titulo:"GTA 6: 15 easter eggs de PELÍCULAS y SERIES escondidos (y dónde encontrarlos)",thumb:"media/L28.jpg"},
+ {id:"P13",d:"2026-12-21",h:"21:00",tipo:"Short",listo:true,titulo:"🎅 POV: encuentras la casa de NAVIDAD de GTA 6",
+  desc:"La casa de Navidad de GTA 6 está en Key Lento: una casa sobre pilotes con rayas rojas y blancas, con Papá Noel y sus renos en el tejado, una lancha verde con nariz roja que pone «Happy Holidays» y un caniche navideño en el jardín.\n\nFuentes: Outputlag, theclick.gg.\nAlgunas imágenes hechas con IA."+FIRMA,
+  tags:"#gta6 #navidad #easteregg #shorts",thumb:"media/P13.jpg",file:"media/P13.mp4"},
+ {id:"L29",d:"2026-12-23",h:"18:00",tipo:"Largo",listo:true,titulo:"GTA 6 edición coleccionista, Ultimate o estándar: ¿cuál comprar? (y cómo reclamar los extras)",thumb:"media/L29.jpg"},
 ];
 const tagsDe=v=>v.tags||("#gta6 #gtavi #gta6español"+(v.tipo==="Short"?" #shorts":""));
 const descDe=v=>(v.desc||(v.titulo+"."+FIRMA))+"\n\n"+tagsDe(v);
