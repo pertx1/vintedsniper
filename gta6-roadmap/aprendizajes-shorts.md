@@ -67,26 +67,36 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 11/12 | 16:00 | K48 | GANADOR | El oso del camión en la autopista | 1.305 (1,06×) |
 | 11/12 | 21:00 | P06 | LOOP (2.ª) | Final secreto si fallas los atracos del desayuno | 1.206 (0,98×) |
 | 12/12 | 11:00 | G01 | 📍 SHORT-GUÍA | Cómo salvar a Nicole | 1.045 (0,85×) |
-| 13/12 | 11:00 | G02 | 📍 SHORT-GUÍA | Porsche rosa gratis (búsqueda: mediana 39k) | |
-| 13/12 | 16:00 | K50 | GANADOR | El barco de Niko Bellic (Platypus IV) | |
-| 13/12 | 21:00 | P07 | PREGUNTA (2.ª) | La casa de Barbie | |
+| 13/12 | 11:00 | G02 | 📍 SHORT-GUÍA | Porsche rosa gratis (búsqueda: mediana 39k) | 1.185 (0,97×) |
+| 13/12 | 16:00 | K50 | GANADOR | El barco de Niko Bellic (Platypus IV) | 2.101 (1,72×) |
+| 13/12 | 21:00 | P07 | PREGUNTA (2.ª) | La casa de Barbie | 1.396 (1,14×) |
 | 12/12 | 16:00 | K49 | GANADOR | La mujer de la antena que sabe quién eres | 1.141 (0,93×) |
 | 12/12 | 21:00 | P08 | SUSURRO (2.ª) | La cabaña del cangrejo gigante | 997 (0,81×) |
-| 14/12 | 11:00 | G03 | 📍 SHORT-GUÍA | El Bugatti (Truffade Thrax) | |
-| 14/12 | 16:00 | K51 | GANADOR | El túnel falso del Correcaminos | |
-| 14/12 | 21:00 | P09 | POV (2.ª) | Mansión de Red Dead = caseta de perro | |
-| 15/12 | 11:00 | G04 | 📍 SHORT-GUÍA | Clonador de llaves (búsqueda: 38k y 28k en el top) | |
-| 15/12 | 16:00 | K52 | GANADOR | La postal de Liberty City (pista de GTA 7) | |
-| 15/12 | 21:00 | P10 | SUSURRO (3.ª) | El signo de interrogación de Capri (misterio de Red Dead) | |
-| 16/12 | 11:00 | G05 | 📍 SHORT-GUÍA | Misión de Mandy «Fontanería» (búsqueda: mediana 147k) | |
-| 16/12 | 16:00 | K53 | GANADOR | Pegatinas del Área 69 de San Andreas en Frogswater | |
+| 14/12 | 11:00 | G03 | 📍 SHORT-GUÍA | El Bugatti (Truffade Thrax) | 1.820 (1,49×) |
+| 14/12 | 16:00 | K51 | GANADOR | El túnel falso del Correcaminos | 11.915 (9,75×) |
+| 14/12 | 21:00 | P09 | POV (2.ª) | Mansión de Red Dead = caseta de perro | 565 (0,46×) |
+| 15/12 | 11:00 | G04 | 📍 SHORT-GUÍA | Clonador de llaves (búsqueda: 38k y 28k en el top) | 1.259 (1,03×) |
+| 15/12 | 16:00 | K52 | GANADOR | La postal de Liberty City (pista de GTA 7) | 1.410 (1,15×) |
+| 15/12 | 21:00 | P10 | SUSURRO (3.ª) | El signo de interrogación de Capri (misterio de Red Dead) | 82 (0,07×) |
+| 16/12 | 11:00 | G05 | 📍 SHORT-GUÍA | Misión de Mandy «Fontanería» (búsqueda: mediana 147k) | 1.076 (0,88×) |
+| 16/12 | 16:00 | K53 | GANADOR | Pegatinas del Área 69 de San Andreas en Frogswater | 1.324 (1,08×) |
 | 16/12 | 21:00 | P11 | TOP 3 (2.ª) | 3 guiños a otros GTA (Big Smoke, Grove Street, Banshee) | 232 (0,19×) |
 | 17/12 | 11:00 | G06 | 📍 SHORT-GUÍA | Cómo guardar coches (y que no desaparezcan) | 1.200 (0,98×) |
-| 20/12 | 16:00 | K54 | GANADOR | El coche de los Cazafantasmas (Capri) | |
-| 20/12 | 21:00 | P12 | PREGUNTA («¿Sabías que…?») | El coche de Jurassic Park (Millport) | |
+| 20/12 | 16:00 | K54 | GANADOR | El coche de los Cazafantasmas (Capri) | 1.125 (0,92×) |
+| 20/12 | 21:00 | P12 | PREGUNTA («¿Sabías que…?») | El coche de Jurassic Park (Millport) | 3.221 (2,64×) |
 | 21/12 | 11:00 | G07 | 📍 SHORT-GUÍA | Misión de la orca (Rosebud, Oceanario) | |
 | 21/12 | 16:00 | K55 | GANADOR | La cueva de Stranger Things (Manifest Canyon) | |
 | 21/12 | 21:00 | P13 | POV (3.ª) | La casa de Navidad de Key Lento | |
+| 22/12→? | 11:00 | G08 | 📍 SHORT-GUÍA | Cómo pescar (muelle, L1, L2/R2) | |
+| 22/12→? | 16:00 | K56 | GANADOR | El final de Tiburón (misión de Kenton, trofeo) | |
+| 22/12→? | 21:00 | P14 | LOOP (3.ª) | La bruja del pantano (Cottonmouth Lake) | |
+
+## Lectura de pruebas 21/12 (mediana del canal recalculada: 1.222, 50 últimos Shorts)
+- **SUSURRO descartado**: P03 0,78× · P08 0,81× · P10 0,07×. No se vuelve a usar.
+- **PREGUNTA, candidata a ganador**: P04 0,99× · P07 1,14× · P12 (Jurassic Park, «¿Sabías que…?») 1.746 en 12 h. Si P12 pasa de 1.833 (1,5×) a las 72 h, pasa a ganador. **23/12: P12 3.221 (2,64×) → PREGUNTA pasa a formato ganador** («¿Sabías que…?» + coche famoso de peli).
+- **TOP 3** (P01 1,03× · P11 0,19×) y **LOOP** (P02 0,86× · P06 0,98×): les falta la 3.ª prueba. **POV**: P05 0,86× · P09 0,46× · P13 el 21/12.
+- **Guías 📍**: G03 Bugatti 1,49× es la mejor; el resto, 0,88-1,03×. Las guías de «conseguir X gratis/raro» van mejor que las de misiones.
+- **Ganadores 🏆**: K51 Correcaminos 9,75× y K50 barco de Niko 1,72×. Funcionan los vehículos/lugares de dibujos y pelis muy conocidas.
 
 ## Lectura de stats 13/12 (50 últimos vídeos, 202 subs, 169.959 vistas)
 
