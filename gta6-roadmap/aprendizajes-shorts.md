@@ -84,9 +84,9 @@ Mediana de visitas del top 10 en español y cuántos canales pequeños (<20k sub
 | 17/12 | 11:00 | G06 | 📍 SHORT-GUÍA | Cómo guardar coches (y que no desaparezcan) | 1.200 (0,98×) |
 | 20/12 | 16:00 | K54 | GANADOR | El coche de los Cazafantasmas (Capri) | 1.125 (0,92×) |
 | 20/12 | 21:00 | P12 | PREGUNTA («¿Sabías que…?») | El coche de Jurassic Park (Millport) | 3.221 (2,64×) |
-| 21/12 | 11:00 | G07 | 📍 SHORT-GUÍA | Misión de la orca (Rosebud, Oceanario) | |
-| 21/12 | 16:00 | K55 | GANADOR | La cueva de Stranger Things (Manifest Canyon) | |
-| 21/12 | 21:00 | P13 | POV (3.ª) | La casa de Navidad de Key Lento | |
+| 21/12 | 11:00 | G07 | 📍 SHORT-GUÍA | Misión de la orca (Rosebud, Oceanario) | 2.286 (1,87×) |
+| 21/12 | 16:00 | K55 | GANADOR | La cueva de Stranger Things (Manifest Canyon) | 2.623 (2,15×) |
+| 21/12 | 21:00 | P13 | POV (3.ª) | La casa de Navidad de Key Lento | 1.464 (1,20×) |
 | 22/12→? | 11:00 | G08 | 📍 SHORT-GUÍA | Cómo pescar (muelle, L1, L2/R2) | |
 | 22/12→? | 16:00 | K56 | GANADOR | El final de Tiburón (misión de Kenton, trofeo) | |
 | 22/12→? | 21:00 | P14 | LOOP (3.ª) | La bruja del pantano (Cottonmouth Lake) | |
